@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/pumpkin",
+  "textures": {
+    "end": "chromacarvings:block/yellow_pumpkin_top",
+    "side": "chromacarvings:block/yellow_pumpkin_side"
+  }
+}

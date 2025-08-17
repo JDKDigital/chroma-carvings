@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "chromacarvings:block/red_jack_o_lantern",
+    "side": "chromacarvings:block/red_pumpkin_side",
+    "top": "chromacarvings:block/red_pumpkin_top"
+  }
+}

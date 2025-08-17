@@ -1,0 +1,7 @@
+// 1.21.1	2025-06-12T20:13:08.2462837	Chroma Carvings Block Tags Provider
+6cc5bfda59489236a1e19f6039f1f88c5354bf66 data/c/tags/block/pumpkins.json
+d130d3d149440492ba0b7f37edfd079aee50cc70 data/c/tags/block/pumpkins/carved.json
+1b20b4125d1ff811d30dd30a6e6e1362c27fcaf4 data/c/tags/block/pumpkins/jack_o_lanterns.json
+fea9593071c3e50397976364010cc1aaf6a4740b data/minecraft/tags/block/enderman_holdable.json
+e8fc51334ba1c31d7e42f9bd73d5277249eb7fa0 data/minecraft/tags/block/mineable/axe.json
+e8fc51334ba1c31d7e42f9bd73d5277249eb7fa0 data/minecraft/tags/block/sword_efficient.json

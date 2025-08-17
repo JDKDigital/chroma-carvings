@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "chromacarvings:block/lime_carved_pumpkin",
+    "side": "chromacarvings:block/lime_pumpkin_side",
+    "top": "chromacarvings:block/lime_pumpkin_top"
+  }
+}

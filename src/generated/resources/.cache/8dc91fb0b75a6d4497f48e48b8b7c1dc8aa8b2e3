@@ -1,0 +1,8 @@
+// 1.21.1	2025-06-12T20:13:08.2482844	Chroma Carvings Item Tags Provider
+6cc5bfda59489236a1e19f6039f1f88c5354bf66 data/c/tags/item/crops/pumpkin.json
+6cc5bfda59489236a1e19f6039f1f88c5354bf66 data/c/tags/item/pumpkins.json
+d130d3d149440492ba0b7f37edfd079aee50cc70 data/c/tags/item/pumpkins/carved.json
+1b20b4125d1ff811d30dd30a6e6e1362c27fcaf4 data/c/tags/item/pumpkins/jack_o_lanterns.json
+6cc5bfda59489236a1e19f6039f1f88c5354bf66 data/c/tags/item/pumpkins/normal.json
+d130d3d149440492ba0b7f37edfd079aee50cc70 data/minecraft/tags/item/enchantable/equippable.json
+d130d3d149440492ba0b7f37edfd079aee50cc70 data/minecraft/tags/item/enchantable/vanishing.json
